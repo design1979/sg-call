@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>GuestDesk · 통합 메시지함</title><link rel="stylesheet" href="/style.css"><script src="/icons.js" defer></script><script src="/app.js" type="module"></script></head>
+<body>
+<div class="shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#inbox"><span class="logo"><i data-lucide="messages-square"></i></span><span><strong>GuestDesk</strong><small>게스트 메시지 관리</small></span></a>
+    <nav id="navigation" aria-label="주 메뉴"></nav>
+    <div class="sidebar-bottom" id="sidebar-bottom"></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar">
+      <button class="icon-button mobile-menu" data-action="menu" aria-label="메뉴"><i data-lucide="menu"></i></button>
+      <div class="breadcrumb"><i data-lucide="layout-grid"></i><span>워크스페이스</span><i data-lucide="chevron-right"></i><b id="crumb">통합 메시지함</b></div>
+      <div class="top-actions"><span class="connection" id="connection"></span><button class="icon-button" data-action="sync" aria-label="동기화" title="동기화"><i data-lucide="refresh-cw"></i></button><span class="separator"></span><span class="operator" title="관리자">운</span></div>
+    </header>
+    <main id="main"><p class="loading">메시지를 불러오는 중입니다…</p></main>
+  </div>
+</div>
+<dialog id="dialog"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+</body></html>

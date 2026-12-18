@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GuestDesk · 객실 문의</title><link rel="stylesheet" href="/style.css"><script src="/icons.js" defer></script><script src="/guest.js" type="module"></script></head>
+<body class="guest-body"><main class="guest-shell">
+  <div class="guest-brand"><span class="logo"><i data-lucide="messages-square"></i></span><strong>GuestDesk</strong></div>
+  <section class="guest-panel" aria-labelledby="guest-title">
+    <header><div class="eyebrow"><span></span> ROOM SERVICE DESK</div><h1 id="guest-title">객실 문의</h1><p id="guest-room">객실 정보를 불러오는 중입니다…</p></header>
+    <div id="guest-log" class="guest-log" aria-live="polite"></div>
+    <form id="guest-form" class="guest-form" hidden>
+      <label class="form-field" id="guest-name"><span>이름</span><input name="name" maxlength="60" placeholder="이름을 입력하세요" required></label>
+      <label class="form-field"><span>메시지</span><textarea name="text" maxlength="3500" rows="3" placeholder="궁금한 점을 입력하세요…" required></textarea></label>
+      <p id="guest-error" class="form-error" role="alert"></p>
+      <button class="button primary" type="submit"><i data-lucide="send"></i> 메시지 전송</button>
+    </form>
+  </section>
+</main></body></html>
